@@ -37,7 +37,7 @@ async def lifespan(app: FastAPI):
 app = FastAPI(
     title="Guard Provider",
     description="Guard-provider service for managing CSPs, Clusters, and Helpers",
-    version="1.0.0",
+    version="1.0.1",
     lifespan=lifespan,
 )
 
@@ -172,7 +172,7 @@ async def ui_manifest() -> dict[str, Any]:
     """Return the UI manifest for the guard-provider service."""
     return {
         "service": "guard-provider",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "endpoints": [
             {"path": "/api/v1/scope", "method": "GET", "label": "Scan Scope"},
             {"path": "/api/v1/csp", "method": "GET", "label": "CSP Entries"},
