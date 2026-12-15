@@ -5,7 +5,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-PYTHON=3.12                    # = FROM python:X.Y in Dockerfile
+PYTHON=3.13                    # = the guard-base/python-3.13 image in Dockerfile
 # Runtime deps = pyproject [project.dependencies] (the Dockerfile's `pip install .`);
 # test deps = the [dev] extra. No private wheels.
 

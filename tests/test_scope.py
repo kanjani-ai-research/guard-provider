@@ -222,7 +222,7 @@ async def test_ui_manifest_structure(client):
     assert response.status_code == 200
     data = response.json()
     assert data["service"] == "guard-provider"
-    assert data["version"] == "1.0.0"
+    assert data["version"] == "1.0.1"
     assert "endpoints" in data
     assert "ui" in data
     assert len(data["endpoints"]) >= 4
